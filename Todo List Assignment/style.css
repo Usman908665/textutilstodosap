@@ -1,0 +1,18 @@
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Google Sans;
+}
+@font-face {
+    font-family: Google Sans;
+    src: url(assets/fonts/google-sans/ProductSans-Light.woff);
+    font-weight: normal;
+    font-style: normal;
+}
+.container{
+    margin-left: 50px;
+}
+.func{
+    margin-left: 5px;
+}
